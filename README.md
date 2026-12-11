@@ -86,14 +86,14 @@
 
 <div align="center">
 <!-- NEWSLETTER_CAFE_ULT:START -->
-<span style="font-size: 1.13em; color: inherit;">Café com IA - 7 de Dezembro de 2026 - Edição #546</span><br>
+<span style="font-size: 1.13em; color: inherit;">Café com IA - 10 de Dezembro de 2026 - Edição #549</span><br>
 <a 
    href="https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fnewsletters%2Fcaf%25C3%25A9-com-ia-as-5-melhores-7177536405340864512&trk=article-ssr-frontend-newsletters_ellipsis-menu-semaphore-sign-in-redirect&guestReportContentType=PONCHO_ARTICLE&_f=guest-reporting"
-   title="Café com IA - 7 de Dezembro de 2026 - Edição #546"
+   title="Café com IA - 10 de Dezembro de 2026 - Edição #549"
 > 
 <img 
    src="assets/img_cafe_ult_post.webp" 
-   alt="Café com IA - 7 de Dezembro de 2026 - Edição #546" 
+   alt="Café com IA - 10 de Dezembro de 2026 - Edição #549" 
    width="55%" 
 />
 </a>
@@ -106,14 +106,14 @@
 
 <div align="center">
 <!-- NEWSLETTER_CAFE_PENULT:START -->
-<span style="font-size: 1.13em; color: inherit;">Café com IA - 4 de Dezembro de 2026 - Edição #545</span><br>
+<span style="font-size: 1.13em; color: inherit;">Café com IA - 9 de Dezembro de 2026 - Edição #548</span><br>
 <a 
    href="https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fnewsletters%2Fcaf%25C3%25A9-com-ia-as-5-melhores-7177536405340864512&trk=article-ssr-frontend-newsletters_ellipsis-menu-semaphore-sign-in-redirect&guestReportContentType=PONCHO_ARTICLE&_f=guest-reporting"
-   title="Café com IA - 4 de Dezembro de 2026 - Edição #545"
+   title="Café com IA - 9 de Dezembro de 2026 - Edição #548"
 > 
 <img 
    src="assets/img_cafe_penult_post.webp" 
-   alt="Café com IA - 4 de Dezembro de 2026 - Edição #545" 
+   alt="Café com IA - 9 de Dezembro de 2026 - Edição #548" 
    width="55%" 
 />
 </a>
@@ -138,14 +138,14 @@
 
 <div align="center">
 <!-- NEWSLETTER_ULT:START -->
-<span style="font-size: 1.13em; color: inherit;">Governança corporativa: o que acontece quando ninguém está olhando?</span><br>
+<span style="font-size: 1.13em; color: inherit;">Além do Novo Mercado: a regulação é o piso, não o teto da governança</span><br>
 <a 
    href="https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fnewsletters%2Ffala-ulisses-7391469228467499008&trk=article-ssr-frontend-newsletters_ellipsis-menu-semaphore-sign-in-redirect&guestReportContentType=PONCHO_ARTICLE&_f=guest-reporting"
-   title="Governança corporativa: o que acontece quando ninguém está olhando?"
+   title="Além do Novo Mercado: a regulação é o piso, não o teto da governança"
 > 
 <img 
    src="assets/img_ult_post.webp" 
-   alt="Governança corporativa: o que acontece quando ninguém está olhando?" 
+   alt="Além do Novo Mercado: a regulação é o piso, não o teto da governança" 
    width="55%" 
 />
 </a>
