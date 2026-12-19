@@ -86,14 +86,14 @@
 
 <div align="center">
 <!-- NEWSLETTER_CAFE_ULT:START -->
-<span style="font-size: 1.13em; color: inherit;">Café com IA - 16 de Dezembro de 2026 - Edição #553</span><br>
+<span style="font-size: 1.13em; color: inherit;">Café com IA - 18 de Dezembro de 2026 - Edição #555</span><br>
 <a 
    href="https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fnewsletters%2Fcaf%25C3%25A9-com-ia-as-5-melhores-7177536405340864512&trk=article-ssr-frontend-newsletters_ellipsis-menu-semaphore-sign-in-redirect&guestReportContentType=PONCHO_ARTICLE&_f=guest-reporting"
-   title="Café com IA - 16 de Dezembro de 2026 - Edição #553"
+   title="Café com IA - 18 de Dezembro de 2026 - Edição #555"
 > 
 <img 
    src="assets/img_cafe_ult_post.webp" 
-   alt="Café com IA - 16 de Dezembro de 2026 - Edição #553" 
+   alt="Café com IA - 18 de Dezembro de 2026 - Edição #555" 
    width="55%" 
 />
 </a>
@@ -106,14 +106,14 @@
 
 <div align="center">
 <!-- NEWSLETTER_CAFE_PENULT:START -->
-<span style="font-size: 1.13em; color: inherit;">Café com IA - 15 de Dezembro de 2026 - Edição #552</span><br>
+<span style="font-size: 1.13em; color: inherit;">Café com IA - 17 de Dezembro de 2026 - Edição #554</span><br>
 <a 
    href="https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fnewsletters%2Fcaf%25C3%25A9-com-ia-as-5-melhores-7177536405340864512&trk=article-ssr-frontend-newsletters_ellipsis-menu-semaphore-sign-in-redirect&guestReportContentType=PONCHO_ARTICLE&_f=guest-reporting"
-   title="Café com IA - 15 de Dezembro de 2026 - Edição #552"
+   title="Café com IA - 17 de Dezembro de 2026 - Edição #554"
 > 
 <img 
    src="assets/img_cafe_penult_post.webp" 
-   alt="Café com IA - 15 de Dezembro de 2026 - Edição #552" 
+   alt="Café com IA - 17 de Dezembro de 2026 - Edição #554" 
    width="55%" 
 />
 </a>
